@@ -35,7 +35,7 @@ I’m a Salesforce and business systems leader with 8+ years of experience manag
 
 I specialize in Salesforce administration, GTM and revenue systems, product ownership, integrations, automation, data governance, reporting, and user adoption. My experience includes leading platform initiatives for 1,500+ users, managing vendors and Agile delivery, and translating complex business needs into scalable solutions.
 
-I hold Bachelor of Applied Science degrees in Computer Science and Computer Engineering from Florida Atlantic University, as well as an Associate of Arts in Computer Science & Engineering, General from Palm Beach State College (2018). I maintain an active public profile on [Trailhead](https://www.salesforce.com/trailblazer/bcangas97) and [LinkedIn](https://www.linkedin.com/in/beatriz-cangas-perez/). My Trailhead learning includes Agentblazer Champion Level 1 (completed August 2026).
+I hold Bachelor of Applied Science degrees in Computer Science and Computer Engineering from Florida Atlantic University, as well as an Associate of Arts in Computer Science & Engineering, General from Palm Beach State College (2018). I maintain an active public profile on [Trailhead](https://www.salesforce.com/trailblazer/bcangas97) and [LinkedIn](https://www.linkedin.com/in/beatriz-cangas-perez/). My Trailhead learning includes Agentblazer Champion Level 1 (completed August 2026) and Champion status for 2025.
 
 ---
 
